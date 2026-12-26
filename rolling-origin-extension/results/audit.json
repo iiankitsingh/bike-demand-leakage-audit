@@ -1,0 +1,9 @@
+{
+  "raw_records": 17379,
+  "expected_source_hours": 17544,
+  "observed_evaluation_hours": 8734,
+  "paired_evaluation_rows": 8646,
+  "audited_fold_metric_cells": 168,
+  "bootstrap_percentile_endpoints": 16,
+  "verdict": "all independent audit assertions passed"
+}
