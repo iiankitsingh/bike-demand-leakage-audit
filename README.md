@@ -108,3 +108,7 @@ For an independent source check, `python fetch_data.py` downloads only the origi
 ### Follow-up: advance planning horizons
 
 [24-, 48-, and 168-hour advance-planning audit](advance-planning-horizon-audit/README.md) compares 18 matched rule/horizon series on 8,389 historical target hours. Weekly means achieved MAE 54.77, 54.77 and 56.85 rentals respectively; paired block intervals do not establish a difference between 168h and 24h. Five independent tests passed and a Mac replay reproduced predictions and metrics exactly apart from interpreter metadata. Historical, exploratory, not a prospective deployment result.
+
+### Follow-up: geographic replication in Seoul
+
+[Seoul forecast replication](seoul-cross-city-forecast-replication/README.md) uses a different public city/year dataset (8,760 hours, 5,856 scored). The equal blend improved historical MAE versus seasonal and expanding HGB (325.40 versus 337.27 and 355.65). Five tests and a full Apple Silicon replay passed; all numerical result files reproduced byte-for-byte. The models are trained locally with fixed settings rather than transferring fitted models between cities. Prepared with automated development assistance; historical only.

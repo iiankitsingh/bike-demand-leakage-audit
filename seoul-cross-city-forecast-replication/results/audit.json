@@ -1,0 +1,6 @@
+{
+  "bootstrap_endpoints": 56,
+  "independent_adaptive_weights": 5856,
+  "independent_target_lag_checks": 5856,
+  "training_boundary_checks": 4
+}
