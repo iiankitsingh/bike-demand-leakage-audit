@@ -112,3 +112,7 @@ For an independent source check, `python fetch_data.py` downloads only the origi
 ### Follow-up: geographic replication in Seoul
 
 [Seoul forecast replication](seoul-cross-city-forecast-replication/README.md) uses a different public city/year dataset (8,760 hours, 5,856 scored). The equal blend improved historical MAE versus seasonal and expanding HGB (325.40 versus 337.27 and 355.65). Five tests and a full Apple Silicon replay passed; all numerical result files reproduced byte-for-byte. The models are trained locally with fixed settings rather than transferring fitted models between cities. Prepared with automated development assistance; historical only.
+
+### Cross-domain companion: whole-day interval coverage
+
+[Beijing PM2.5 path interval audit](beijing-pm25-path-intervals/README.md) evaluates 3,216 complete historical station-days (77,184 hours) with all 24 forecast intervals fixed at midnight. Hourly pooled 90% calibration covered 90.09% of hours but 70.09% of whole days; day-max calibration covered 89.61% of whole days with wider intervals. Seven tests and a complete Mac replay matched exact counts and artifacts. Historical complete-case evaluation only, not a health or forecasting-deployment recommendation. Raw source is separately downloaded under its original CC BY 4.0 terms.
