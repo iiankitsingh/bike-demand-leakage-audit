@@ -1,0 +1,4 @@
+Frozen source predictions SHA256 05f45c18c71974c5f8b921e66766043e900e127002c3c5565070456813ec2e75, 8646 rows; 1420 warmup, 7226 scored.
+Independent direct-history audit matched all 173,424 predictions, source cutoffs, losses, and 144 summaries.
+Six unit controls passed; exact quantile ranks tested through n=1499 for all three quantiles. Two full runs produced byte-identical deterministic gzip/CSV outputs.
+No point model retraining, external source changes, or prospective evaluation.
