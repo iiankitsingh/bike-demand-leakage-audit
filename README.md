@@ -96,3 +96,7 @@ For an independent source check, `python fetch_data.py` downloads only the origi
 - `test_study.py` contains regression tests; `study.py` contains the complete calculation.
 - The dataset is two historical years from one bike system. There is only one predefined validation period and one final two-month holdout. This study does not estimate uncertainty or statistical significance, compare all model families, test multiple years or locations, model unmet demand, build a future weather prediction service, or forecast multiple hours ahead. It does not establish causal effects or business ROI.
 - The next rigorous experiment would use multiple rolling-origin evaluation windows, archived weather forecasts, tune models using training/validation windows only, and retain a final independent temporal test. Better demand models should outperform a strong simple baseline under the same information constraints before complexity is justified.
+
+### Follow-up: adaptive interval feedback
+
+[Adaptive prediction intervals under delayed feedback](adaptive-interval-feedback/README.md) tests 173,424 interval records over 7,226 observed hours. At nominal 90% with one-hour label release, group adaptation improved worst-group coverage from 71.09% to 87.76% and reduced interval score by 5.38%. Historical, exploratory; no guarantee.

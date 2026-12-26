@@ -1,0 +1,12 @@
+5 unit tests; independent audit 173424 interval records and 432 aggregates; fresh full replay byte-identical (records/summary/bootstrap).
+test_delay_and_feedback (test_study.TestAdaptiveIntervals.test_delay_and_feedback) ... ok
+test_future_label_invariance (test_study.TestAdaptiveIntervals.test_future_label_invariance) ... ok
+test_miss_and_hit_feedback (test_study.TestAdaptiveIntervals.test_miss_and_hit_feedback) ... ok
+test_rank (test_study.TestAdaptiveIntervals.test_rank) ... ok
+test_static_reproduces_published_primary (test_study.TestAdaptiveIntervals.test_static_reproduces_published_primary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.179s
+
+OK
+Independent chronological audit: 173,424 interval rows; 432 aggregates; exact source timestamps, release cutoffs, ordered residuals, ranks, state, bounds and scores verified.
