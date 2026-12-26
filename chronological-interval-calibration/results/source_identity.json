@@ -1,0 +1,17 @@
+{
+  "commit": "3043ffdb432647883bc4044dd777067ffd0489e5",
+  "data_sha": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+  "delay_sensitivity_hours": 24,
+  "evaluation_rows": 7226,
+  "levels": [
+    90,
+    95
+  ],
+  "methods": [
+    "seasonal",
+    "hgb"
+  ],
+  "pred_sha": "05f45c18c71974c5f8b921e66766043e900e127002c3c5565070456813ec2e75",
+  "records": 144520,
+  "warmup_rows": 1420
+}

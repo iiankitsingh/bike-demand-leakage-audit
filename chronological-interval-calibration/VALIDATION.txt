@@ -1,0 +1,7 @@
+Pinned original study 3043ffdb432647883bc4044dd777067ffd0489e5; source prediction/data SHA-256 verified. Protocol/source/test FROZEN.sha256 was recorded before interval computation.
+Four unit tests passed. Two complete computations reproduced all files byte-identically, including 144,520 raw interval rows, 280 summary rows, 18 bootstrap rows and SVG chart.
+PASS: 17,379 source rows; 8,646 point predictions and exact seasonal values; 144,520 chronological interval rows, eligible sets/quantiles/metrics; 280 summaries; 18 paired bootstrap contrasts, 36 endpoints.
+PASS: 17,379 source rows; 8,646 point predictions and exact seasonal values; 144,520 chronological interval rows, eligible sets/quantiles/metrics; 280 summaries; 18 paired bootstrap contrasts, 36 endpoints.
+Uncompressed intervals.csv SHA256: 6a22e52373baaf10e55e4bde85c56ddd7a7e72e3a7790495f35503a5466f68a0
+Gzip is deterministic (mtime=0) and decompression verified byte-identical to generated raw CSV. SVG parsed as valid XML and contains data-derived marks only.
+No production claim, no exchangeability guarantee; retrospective, reused prior point forecasts, fixed existing data attribution. Python 3.12 standard library, no paid API or external models.
