@@ -104,3 +104,7 @@ For an independent source check, `python fetch_data.py` downloads only the origi
 ### Follow-up: adaptive interval feedback
 
 [Adaptive prediction intervals under delayed feedback](adaptive-interval-feedback/README.md) tests 173,424 interval records over 7,226 observed hours. At nominal 90% with one-hour label release, group adaptation improved worst-group coverage from 71.09% to 87.76% and reduced interval score by 5.38%. Historical, exploratory; no guarantee.
+
+### Follow-up: advance planning horizons
+
+[24-, 48-, and 168-hour advance-planning audit](advance-planning-horizon-audit/README.md) compares 18 matched rule/horizon series on 8,389 historical target hours. Weekly means achieved MAE 54.77, 54.77 and 56.85 rentals respectively; paired block intervals do not establish a difference between 168h and 24h. Five independent tests passed and a Mac replay reproduced predictions and metrics exactly apart from interpreter metadata. Historical, exploratory, not a prospective deployment result.
