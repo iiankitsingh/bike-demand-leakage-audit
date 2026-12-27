@@ -118,3 +118,7 @@ For a **read-only, standard-library check of the original fixed-split saved repo
 ### Cross-domain companion: whole-day interval coverage
 
 [Beijing PM2.5 path interval audit](beijing-pm25-path-intervals/README.md) evaluates 3,216 complete historical station-days (77,184 hours) with all 24 forecast intervals fixed at midnight. Hourly pooled 90% calibration covered 90.09% of hours but 70.09% of whole days; day-max calibration covered 89.61% of whole days with wider intervals. Seven tests and a complete Mac replay matched exact counts and artifacts. Historical complete-case evaluation only, not a health or forecasting-deployment recommendation. Raw source is separately downloaded under its original CC BY 4.0 terms.
+
+### Follow-up: equal-hour/day weighting and signed-error aggregation
+
+[Day/hour weighting audit](day-hour-weighting-audit/README.md) uses the original 2,821 eligible archived predictions and five fixed methods. All-common hourly ranks remain unchanged with equal-day weights, but the holdout calendar+lags versus seasonal-mean gap narrows; signed daily error aggregation changes rankings through cancellation and is expressly not a day-ahead forecast. Six tests, independent exact timestamp/decimal audit and byte-identical replay; aggregate coverage and metrics only.

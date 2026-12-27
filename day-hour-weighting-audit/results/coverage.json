@@ -1,0 +1,48 @@
+{
+  "aggregate_metric_rows": 30,
+  "eligible_methods": [
+    "naive_24h",
+    "naive_168h",
+    "naive_mean_24_168",
+    "calendar_hgb",
+    "calendar_lags_hgb"
+  ],
+  "source_absent_wall_clock_hours": 165,
+  "source_observed_rows": 17379,
+  "source_sha256": {
+    "data/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+    "results/holdout_predictions.csv": "6a4f2e7c20192a0d826fcf905a4eab56b1aab6c4545971188f6c5666c2b7e02a",
+    "results/metrics.json": "ffd98b416c3949cdec3450ad4f62a93bcc837c5fdf2f8a3909ada1d497449831",
+    "results/validation_predictions.csv": "9a2ae2d5b561ed6b715c3de420b130897a7fe56ecda9fc9c175cd28a090f9004"
+  },
+  "split_coverage": {
+    "holdout": {
+      "common_rows": 1417,
+      "complete_common_days": 49,
+      "complete_observed_days": 57,
+      "days_with_missing_target_labels": 4,
+      "days_with_observed_rows_missing_lags": 9,
+      "expected_days": 61,
+      "expected_wall_clock_hours": 1464,
+      "missing_target_hours": 4,
+      "observed_rows": 1460,
+      "observed_rows_excluded_missing_lags": 43,
+      "partial_common_days": 12,
+      "zero_common_days": 0
+    },
+    "validation": {
+      "common_rows": 1404,
+      "complete_common_days": 58,
+      "complete_observed_days": 59,
+      "days_with_missing_target_labels": 2,
+      "days_with_observed_rows_missing_lags": 2,
+      "expected_days": 61,
+      "expected_wall_clock_hours": 1464,
+      "missing_target_hours": 36,
+      "observed_rows": 1428,
+      "observed_rows_excluded_missing_lags": 24,
+      "partial_common_days": 2,
+      "zero_common_days": 1
+    }
+  }
+}
