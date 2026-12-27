@@ -122,3 +122,7 @@ For a **read-only, standard-library check of the original fixed-split saved repo
 ### Follow-up: equal-hour/day weighting and signed-error aggregation
 
 [Day/hour weighting audit](day-hour-weighting-audit/README.md) uses the original 2,821 eligible archived predictions and five fixed methods. All-common hourly ranks remain unchanged with equal-day weights, but the holdout calendar+lags versus seasonal-mean gap narrows; signed daily error aggregation changes rankings through cancellation and is expressly not a day-ahead forecast. Six tests, independent exact timestamp/decimal audit and byte-identical replay; aggregate coverage and metrics only.
+
+### Follow-up: daily-total versus hourly accuracy
+
+[Common-origin daily planning audit](daily-total-planning-audit/README.md) compares 1,048 forecast-day records (25,152 hourly predictions) on 262 complete matched days. Changing from hourly to daily-total loss reverses the strict winner on 93 days at 24h lead and 81 days at 168h lead; six tests and independent exact audit. Historical complete-case comparison only.
